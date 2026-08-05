@@ -54,8 +54,8 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Chandra0771&show_icons=true&theme=dark&hide_border=true" alt="GitHub Stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chandra0771&layout=compact&theme=dark&hide_border=true" alt="Top Languages"/>
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Chandra0771&show_icons=true&theme=dark&hide_border=true" alt="GitHub Stats"/>
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Chandra0771&layout=compact&theme=dark&hide_border=true" alt="Top Languages"/>
 </p>
 
 <br>
