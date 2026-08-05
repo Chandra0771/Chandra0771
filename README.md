@@ -1,15 +1,13 @@
 <h1 align="center">Hi 👋, I'm Chandrakanta Majhee</h1>
-<h3 align="center">B.Sc. Computer Science Graduate · Software Development Intern</h3>
+<h3 align="center">B.Sc. Computer Science Graduate · Machine Learning Intern</h3>
 
 <p align="center">Turning complex problems into clean, efficient code.</p>
 
 <p align="center">
-  <a href="mailto:your.email@example.com">
+  <a href="mailto:chandrakantamajhee63@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
-  <a href="https://linkedin.com/in/your-linkedin-handle">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
+  
 </p>
 
 <br>
@@ -17,10 +15,10 @@
 ## 🚀 About Me
 
 - 🎓 B.Sc. Computer Science graduate, based in India
-- 💼 Currently interning, gaining hands-on experience building real-world software
-- 🧩 I enjoy building practical, full-stack applications — management systems, ordering platforms, and web tools
-- 🔭 Currently deepening my backend skills with Python & Flask
-- 📫 Reach me at **your.email@example.com**
+- 💼 Currently interning in Machine Learning, working hands-on with real-world projects using TensorFlow
+- 🧩 Also enjoy building full-stack applications — management systems, ordering platforms, and web tools
+- 🔭 Currently strengthening my ML fundamentals and deep learning skills
+- 📫 Reach me at **chandrakantamajhee63@gmail.com**
 
 <br>
 
@@ -28,6 +26,7 @@
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++"/>
   <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP"/>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
