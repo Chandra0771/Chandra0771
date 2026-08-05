@@ -46,9 +46,6 @@
 | 📚 [**Library Management System**](https://github.com/Chandra0771/Library_Management) | Tracks books, borrowers, and library records efficiently. | Python, Flask |
 | 🏨 [**Hotel Management System**](https://github.com/Chandra0771/Hotel-Management) | Manages hotel bookings and day-to-day operations. | HTML, CSS, JS |
 | 🍽️ [**The Grand Table**](https://github.com/Chandra0771/The-Grand-Table) | A food ordering web application. *(in progress)* | HTML, CSS, JS |
-| 👨‍🍳 [**Chef Ordering App**](https://github.com/Chandra0771/chef_ordering_app) | A food ordering platform. *(in progress)* | HTML, CSS, JS |
-| 🌐 [**Trivon**](https://github.com/Chandra0771/Trivon) | My personal portfolio website. | HTML, CSS, JS |
-
 <br>
 
 ## 📊 GitHub Stats
